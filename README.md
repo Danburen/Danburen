@@ -9,16 +9,19 @@ I'm Danburen,a normal 🧑‍🎓 college student from china in year 4 strugglin
 ### 🛠️Main Project:
 <div align="center">
 
-## [VeloChatX](https://github.com/Danburen/VeloChatX)
 
-<img src="https://danburen.github.io/nitrowater-plugin-docs/velochatx/logo.svg" alt="VeloChatX Logo" width="120" height="120" />
+
+[<img src="https://danburen.github.io/nitrowater-plugin-docs/velochatx/logo.svg" alt="VeloChatX Logo" width="120" height="120" />](https://github.com/Danburen/VeloChatX)
+
+**VeloChatX**
 
 A Minecraft Velocity server plugin focused on distributing players' messages with rich additional features.
 
+---
 
-## [NitroWater](https://github.com/Danburen/nitrowater)
+[<img src="https://nitrowater.cn/favicon.svg" alt="NitroWater Logo" width="120" height="120" />](https://github.com/Danburen/nitrowater)
 
-<img src="https://nitrowater.cn/favicon.svg" alt="NitroWater Logo" width="120" height="120" />
+**NitroWater**
 
 A one-stop platform for Minecraft server owners — server toolbox, plugin center, and AI assistant
 
